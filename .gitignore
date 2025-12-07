@@ -1,7 +1,6 @@
 venv/
 .idea/
 global_trend/.env
-global_trend/integration/.env
 bin/
 __pycache__/
 migrations/__pycache__/
